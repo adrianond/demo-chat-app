@@ -1,0 +1,22 @@
+<div class="container">
+  <h2>Demo Chat APP</h2>
+  <label>{{ messageBoasVindas }}</label>
+
+ <textarea rows="10" cols="50" [value]="messageLog" readonly class="message-box"></textarea>
+
+  <label for="usuarios">Selecione um usuário:</label>
+  <div class="combo-botao-container">
+    <select [(ngModel)]="usuarioSelecionado">
+      <option *ngFor="let user of usuarios" [value]="user.id">{{ user.name }}</option>
+    </select>
+
+    <button (click)="sendMessage()">Enviar</button>
+  </div>
+
+  <!-- Textarea para digitar a mensagem -->
+  <textarea rows="10" cols="50"  [(ngModel)]="mensagemDigitada" class="message-box" placeholder="Digite sua mensagem aqui..."></textarea>
+
+
+
+  <button (click)="sair()">sair</button>
+</div>

@@ -1,0 +1,24 @@
+.error-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.error-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.error-icon {
+  font-size: 40px;
+  color: red;
+}
+
+.header {
+  display: block;
+}
+
+.action {
+  display: block;
+}
